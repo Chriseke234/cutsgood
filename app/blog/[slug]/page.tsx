@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getBlogPostBySlug, getBlogPosts } from '@/lib/supabase';
-import { Clock, ArrowLeft, Calendar, ArrowRight, Tag } from 'lucide-react';
+import { Clock, ArrowLeft } from 'lucide-react';
 import { BlogCard } from '@/components/ui/BlogCard';
 
 interface BlogPageProps {
@@ -111,24 +111,6 @@ export default async function BlogPostDetailPage({ params }: BlogPageProps) {
               #{tag}
             </span>
           ))}
-        </div>
-
-        {/* In-Article Booking Ribbon */}
-        <div className="mt-12 p-8 bg-white border border-brand-border shadow-card flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div>
-            <h3 className="font-serif text-xl font-medium text-brand-dark">
-              Ready for your next signature cut?
-            </h3>
-            <p className="text-xs text-neutral-600 mt-1">
-              Book a chair with Marcus, Daniel, James, or Julian today.
-            </p>
-          </div>
-          <Link
-            href="/book"
-            className="px-6 py-3 bg-brand-dark text-white hover:bg-brand-teal text-xs font-semibold tracking-wider uppercase transition-colors shrink-0"
-          >
-            Book Appointment
-          </Link>
         </div>
       </article>
 
