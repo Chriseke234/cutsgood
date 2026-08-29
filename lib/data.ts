@@ -77,6 +77,87 @@ export const HERO_SLIDES = [
   },
 ];
 
+export const SERVICES_HERO_SLIDES = [
+  {
+    id: "services-slide-1",
+    eyebrow: "THE SERVICE MENU",
+    headline: "Signature Grooming Rituals",
+    description: "Every treatment begins with a dedicated face shape analysis and concludes with warm lather razor finishing.",
+    image: "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1920&q=80",
+    alt: "Precision hair styling and scissor tapering",
+  },
+  {
+    id: "services-slide-2",
+    eyebrow: "TRADITIONAL SHAVING",
+    headline: "Hot Towel Steam & Blade Precision",
+    description: "Multi-pass straight razor shaving with botanical sandalwood essential lather and cold alum cloth finishing.",
+    image: "https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=1920&q=80",
+    alt: "Traditional straight razor hot steam shave",
+  },
+  {
+    id: "services-slide-3",
+    eyebrow: "FACIAL ARCHITECTURE",
+    headline: "Beard Sculpting & Contouring",
+    description: "Custom geometric line-ups and organic cedarwood conditioning for distinguished facial hair.",
+    image: "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1920&q=80",
+    alt: "Master barber shaping and defining beard neckline",
+  },
+];
+
+export const BARBERS_HERO_SLIDES = [
+  {
+    id: "barbers-slide-1",
+    eyebrow: "THE CRAFTSMEN",
+    headline: "Masters of the Blade & Scissor",
+    description: "Decades of combined international mastery in London, Florence, and New York across bespoke scissorcraft.",
+    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1920&q=80",
+    alt: "Master barber in classic atelier attire",
+  },
+  {
+    id: "barbers-slide-2",
+    eyebrow: "PRECISION & DISCIPLINE",
+    headline: "Millimeter Accuracy in Every Cut",
+    description: "Our craftsmen tailor every clipper fade and scissor angle around your unique cranial structure.",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1920&q=80",
+    alt: "Senior barber shaping haircut contours",
+  },
+  {
+    id: "barbers-slide-3",
+    eyebrow: "UNHURRIED LUXURY",
+    headline: "Bespoke Consultations & Rituals",
+    description: "Reserve a chair with your preferred craftsman for an unhurried, private grooming experience.",
+    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1920&q=80",
+    alt: "Traditional barber preparing straight razor",
+  },
+];
+
+export const ABOUT_HERO_SLIDES = [
+  {
+    id: "about-slide-1",
+    eyebrow: "HERITAGE & CRAFT",
+    headline: "Traditional Discipline. Contemporary Refinement.",
+    description: "Founded in 2018 as a sanctuary for gentlemen who value quiet confidence and surgical scissor discipline.",
+    image: "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1920&q=80",
+    alt: "Vintage barbershop interior with warm ambient illumination",
+  },
+  {
+    id: "about-slide-2",
+    eyebrow: "ATELIER PROTOCOL",
+    headline: "Hospital-Grade Hygiene Standards",
+    description: "Single-use platinum blades, medical ultrasonic shear sterilization, and organic paraben-free tonics.",
+    image: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=80",
+    alt: "Master barber working with client",
+  },
+  {
+    id: "about-slide-3",
+    eyebrow: "SANCTUARY OF STYLE",
+    headline: "Unhurried Service & Private Lounge",
+    description: "Single-malt scotch, cold-pressed espresso, and bespoke care designed around your stature.",
+    image: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1920&q=80",
+    alt: "Atmospheric view of barbershop chair and mirror",
+  },
+];
+
 export const SERVICES: Service[] = [
   {
     id: "haircut",
