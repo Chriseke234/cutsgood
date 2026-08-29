@@ -14,7 +14,7 @@ const ICON_MAP: Record<string, React.ElementType> = {
 
 export function AIFeaturesSection() {
   return (
-    <section className="py-20 lg:py-32 bg-brand-surface text-white relative overflow-hidden border-b border-white/10">
+    <section className="py-20 lg:py-28 bg-brand-surface text-white relative overflow-hidden border-b border-white/10">
       {/* Subtle Background Elements */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-brand-teal/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-brand-gold/5 rounded-full blur-3xl pointer-events-none" />
@@ -22,9 +22,9 @@ export function AIFeaturesSection() {
       <div className="max-w-container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Heading */}
         <SectionHeading
-          eyebrow="INTELLIGENT TECHNOLOGY"
+          eyebrow="STUDIO TECHNOLOGY"
           title="A SMARTER GROOMING EXPERIENCE"
-          description="Technology that makes your barbershop experience easier — without getting in the way. Tailored recommendations, natural booking, and 24/7 grooming concierge."
+          description="Subtle technology that makes your barbershop experience easier — without getting in the way."
           align="center"
           theme="dark"
         />
@@ -80,32 +80,6 @@ export function AIFeaturesSection() {
               </div>
             );
           })}
-        </div>
-
-        {/* Action Banner */}
-        <div className="mt-14 p-8 bg-brand-black border border-white/15 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h4 className="font-serif text-xl sm:text-2xl text-white">
-              Ready to find your ideal style?
-            </h4>
-            <p className="text-xs sm:text-sm text-neutral-300 font-light mt-1">
-              Answer 5 simple questions to get tailored haircut and barber recommendations.
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
-            <Link
-              href="/style-recommendation"
-              className="px-6 py-3 bg-brand-teal text-white hover:bg-brand-teal-hover text-xs font-semibold tracking-[0.2em] uppercase transition-colors"
-            >
-              START STYLE QUIZ
-            </Link>
-            <Link
-              href="/ai-assistant"
-              className="px-6 py-3 bg-white/10 hover:bg-white/20 text-white text-xs font-semibold tracking-[0.2em] uppercase border border-white/20 transition-colors"
-            >
-              CHAT WITH CONCIERGE
-            </Link>
-          </div>
         </div>
       </div>
     </section>

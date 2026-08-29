@@ -1,12 +1,8 @@
 'use client';
 
 import React, { useState } from 'react';
-import { SERVICES, BUSINESS_INFO } from '../../lib/data';
-import { SectionHeading } from '../../components/ui/SectionHeading';
-import { ServiceCard } from '../../components/ui/ServiceCard';
-import { MessageCircle, Calendar } from 'lucide-react';
-import Link from 'next/link';
-import { generateWhatsAppInquiryUrl } from '../../lib/whatsapp';
+import { SERVICES } from '@/lib/data';
+import { ServiceCard } from '@/components/ui/ServiceCard';
 
 export default function ServicesPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
@@ -17,10 +13,6 @@ export default function ServicesPage() {
     selectedCategory === 'All'
       ? SERVICES
       : SERVICES.filter((s) => s.category === selectedCategory);
-
-  const whatsappUrl = generateWhatsAppInquiryUrl({
-    customMessage: `Hi Atelier CutsGood, I have questions about your service menu and available appointment slots.`,
-  });
 
   return (
     <div className="bg-brand-bg min-h-screen">
@@ -34,7 +26,7 @@ export default function ServicesPage() {
             Signature Grooming Rituals
           </h1>
           <p className="mt-4 text-sm sm:text-base text-neutral-600 font-light max-w-2xl mx-auto leading-relaxed">
-            Every service is tailored to your hair structure, growth patterns, and personal aesthetic. Includes complimentary beverage and apothecary finishing.
+            Every service is tailored to your hair structure, growth patterns, and personal aesthetic. Includes complimentary beverage and bespoke apothecary finishing.
           </p>
 
           {/* Category Filter Pills */}
@@ -62,37 +54,6 @@ export default function ServicesPage() {
           {filteredServices.map((service) => (
             <ServiceCard key={service.id} service={service} variant="vertical" />
           ))}
-        </div>
-
-        {/* Custom Package / WhatsApp Inquiries Ribbon */}
-        <div className="mt-16 p-8 bg-white border border-brand-border flex flex-col md:flex-row items-center justify-between gap-6 shadow-card">
-          <div>
-            <h3 className="font-serif text-2xl font-medium text-brand-dark">
-              Looking for a custom wedding party or corporate package?
-            </h3>
-            <p className="text-xs sm:text-sm text-neutral-600 font-light mt-1">
-              We offer private studio buyouts with catered single-malt tastings and bespoke group rituals.
-            </p>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-[#25D366] text-white hover:bg-[#1EBE5D] text-xs font-semibold tracking-wider uppercase transition-colors"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Inquire on WhatsApp</span>
-            </a>
-            <Link
-              href="/book"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-brand-dark text-white hover:bg-brand-teal text-xs font-semibold tracking-wider uppercase transition-colors"
-            >
-              <Calendar className="w-4 h-4" />
-              <span>Book Appointment</span>
-            </Link>
-          </div>
         </div>
       </section>
     </div>
