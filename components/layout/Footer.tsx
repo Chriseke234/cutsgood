@@ -28,7 +28,7 @@ export function Footer() {
             </Link>
 
             <p className="text-sm text-neutral-300 max-w-md leading-relaxed font-light">
-              Precision grooming, timeless scissorcraft, and intelligent style consultation in an editorial atelier setting. Built for gentlemen who value quiet confidence.
+              Precision grooming, timeless scissorcraft, and personalized style consultations in an editorial atelier setting. Built for gentlemen who value quiet confidence.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-3">
@@ -71,10 +71,10 @@ export function Footer() {
                 <Link href="/barbers" className="hover:text-brand-teal transition-colors">Master Barbers</Link>
               </li>
               <li>
-                <Link href="/style-recommendation" className="hover:text-brand-teal transition-colors">AI Style Quiz</Link>
+                <Link href="/style-recommendation" className="hover:text-brand-teal transition-colors">Style Consultation</Link>
               </li>
               <li>
-                <Link href="/ai-assistant" className="hover:text-brand-teal transition-colors">AI Grooming Assistant</Link>
+                <Link href="/ai-assistant" className="hover:text-brand-teal transition-colors">Studio Concierge</Link>
               </li>
               <li>
                 <Link href="/blog" className="hover:text-brand-teal transition-colors">Grooming Journal</Link>
@@ -152,12 +152,12 @@ export function Footer() {
         {/* Bottom Bar: Copyright & Local Schema Tag */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400 font-light">
           <div>
-            © {new Date().getFullYear()} {BUSINESS_INFO.name}. All rights reserved. Precision Barbering & AI Grooming.
+            © {new Date().getFullYear()} {BUSINESS_INFO.name}. All rights reserved. Precision Barbering &amp; Timeless Grooming.
           </div>
           <div className="flex items-center gap-6">
-            <Link href="/contact" className="hover:text-white transition-colors">Privacy Policy</Link>
-            <Link href="/contact" className="hover:text-white transition-colors">Terms of Service</Link>
-            <Link href="/contact" className="hover:text-white transition-colors">Studio Hygiene Code</Link>
+            <Link href="/faq" className="hover:text-white transition-colors">Booking Policy</Link>
+            <Link href="/about#hygiene" className="hover:text-white transition-colors">Studio Hygiene Code</Link>
+            <Link href="/contact" className="hover:text-white transition-colors">Contact Concierge</Link>
           </div>
         </div>
       </div>

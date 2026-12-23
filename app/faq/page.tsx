@@ -38,7 +38,7 @@ export default function FAQPage() {
             Frequently Asked Questions
           </h1>
           <p className="mt-4 text-sm sm:text-base text-neutral-600 font-light max-w-2xl mx-auto leading-relaxed">
-            Everything you need to know about our grooming appointments, barbershop etiquette, botanical formulations, and AI style recommendations.
+            Everything you need to know about our grooming appointments, barbershop etiquette, botanical formulations, and style consultations.
           </p>
 
           {/* Category Filter Pills */}
@@ -107,7 +107,7 @@ export default function FAQPage() {
             Still Have Questions?
           </h3>
           <p className="text-xs sm:text-sm text-neutral-600 font-light max-w-md mx-auto">
-            Ask our 24/7 AI Grooming Concierge or message our studio team directly on WhatsApp for personal attention.
+            Ask our 24/7 Studio Concierge or message our team directly on WhatsApp for personal attention.
           </p>
 
           <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
@@ -115,8 +115,7 @@ export default function FAQPage() {
               href="/ai-assistant"
               className="inline-flex items-center gap-2 px-6 py-3 bg-brand-dark text-white hover:bg-brand-teal text-xs font-semibold tracking-wider uppercase transition-colors"
             >
-              <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
-              <span>Ask AI Assistant</span>
+              <span>Ask Our Concierge</span>
             </Link>
 
             <a

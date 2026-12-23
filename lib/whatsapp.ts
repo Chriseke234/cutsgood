@@ -56,7 +56,7 @@ export function generateWhatsAppInquiryUrl(params: WhatsAppInquiryParams): strin
   let message = `Hi ${BUSINESS_INFO.name}, `;
 
   if (params.topic === 'ai-handoff') {
-    message += `I was speaking with your AI grooming assistant on your website and would like to speak directly with a team member about: "${params.customMessage || 'booking and services'}".`;
+    message += `I was chatting with your studio concierge on your website and would like to speak directly with a team member about: "${params.customMessage || 'booking and services'}".`;
   } else if (params.topic === 'service' && params.serviceName) {
     message += `I have a question regarding your "${params.serviceName}" service. Could you provide more details?`;
   } else if (params.topic === 'product' && params.productName) {

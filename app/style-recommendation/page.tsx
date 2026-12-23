@@ -41,7 +41,7 @@ export default function StyleRecommendationPage() {
 
   const whatsappShareUrl = result
     ? generateWhatsAppInquiryUrl({
-        customMessage: `Hi Atelier CutsGood, I completed your AI Style Consultation and received the "${result.title}" recommendation. I would like to book an appointment with ${result.recommendedBarberName} to discuss this cut.`,
+        customMessage: `Hi Atelier CutsGood, I completed your Style Consultation and received the "${result.title}" recommendation. I would like to book an appointment with ${result.recommendedBarberName} to discuss this cut.`,
       })
     : '#';
 
@@ -55,7 +55,7 @@ export default function StyleRecommendationPage() {
             <span>BESPOKE CONSULTATION</span>
           </div>
           <h1 className="font-serif text-3xl sm:text-5xl font-medium text-brand-dark tracking-tight leading-tight">
-            AI Style Recommendation Engine
+            Personal Style Consultation
           </h1>
           <p className="mt-3 text-xs sm:text-sm text-neutral-600 font-light max-w-xl mx-auto">
             Discover haircut silhouettes, grooming rituals, and master craftsmen tailored to your routine.

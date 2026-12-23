@@ -15,16 +15,12 @@ const ICON_MAP: Record<string, React.ElementType> = {
 export function AIFeaturesSection() {
   return (
     <section className="py-20 lg:py-28 bg-brand-surface text-white relative overflow-hidden border-b border-white/10">
-      {/* Subtle Background Elements */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-brand-teal/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-brand-gold/5 rounded-full blur-3xl pointer-events-none" />
-
       <div className="max-w-container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Heading */}
         <SectionHeading
-          eyebrow="STUDIO TECHNOLOGY"
-          title="A SMARTER GROOMING EXPERIENCE"
-          description="Subtle technology that makes your barbershop experience easier — without getting in the way."
+          eyebrow="THE CLIENT EXPERIENCE"
+          title="EFFORTLESS FROM CHAIR TO CONCIERGE"
+          description="Thoughtful hospitality that makes discovering your style and reserving your chair effortless."
           align="center"
           theme="dark"
         />

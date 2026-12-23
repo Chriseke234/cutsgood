@@ -10,16 +10,16 @@ import { MobileBottomBar } from '../components/shared/MobileBottomBar';
 import { BUSINESS_INFO } from '../lib/data';
 
 export const metadata: Metadata = {
-  title: `${BUSINESS_INFO.name} | Premium Barbershop & AI Grooming Concierge`,
+  title: `${BUSINESS_INFO.name} | Premium Barbershop & Grooming Studio`,
   description:
-    'Experience timeless British & Italian master scissorcraft, hot steam towel rituals, and bespoke AI-assisted style consultations in an editorial atelier setting. Book online or chat via WhatsApp.',
+    'Experience timeless British & Italian master scissorcraft, hot steam towel rituals, and bespoke style consultations in an editorial atelier setting. Book online or chat via WhatsApp.',
   keywords: [
     'Barbershop',
     'Master Barber',
     'Haircut',
     'Beard Trim',
     'Hot Towel Shave',
-    'AI Style Recommendation',
+    'Style Consultation',
     'Men Grooming',
     'Atelier CutsGood',
   ],

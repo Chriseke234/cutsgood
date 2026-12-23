@@ -2,7 +2,7 @@
 
 import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
-import { Sparkles, Send, MessageCircle, Calendar, RefreshCw, Scissors, Bot, User, Loader2, ArrowRight } from 'lucide-react';
+import { Send, MessageCircle, Calendar, RefreshCw, Scissors, Loader2 } from 'lucide-react';
 import { ChatMessage } from '../../lib/types';
 import { generateSmartAssistantResponse } from '../../lib/ai/assistant';
 import { BUSINESS_INFO } from '../../lib/data';
@@ -14,7 +14,7 @@ export default function AIAssistantPage() {
       id: 'welcome-page',
       sender: 'assistant',
       timestamp: 'Now',
-      text: `Welcome to the Atelier CutsGood AI Concierge. I have complete knowledge of our scissor rituals, beard treatments, apothecary products, and master barber schedules. What questions may I answer for you?`,
+      text: `Welcome to Atelier CutsGood. I can help you with our haircut and shave rituals, apothecary products, pricing, and barber schedules. What may I answer for you today?`,
       suggestions: [
         'What haircut should I get?',
         'Which service is best for my beard?',
@@ -98,7 +98,7 @@ export default function AIAssistantPage() {
 
   const whatsappUrl = generateWhatsAppInquiryUrl({
     topic: 'ai-handoff',
-    customMessage: 'Hi Atelier CutsGood, I was chatting with your AI assistant and would like to speak directly with the concierge.',
+    customMessage: 'I was chatting with your studio concierge and would like to speak directly with the front desk.',
   });
 
   return (
@@ -107,11 +107,11 @@ export default function AIAssistantPage() {
         {/* Header */}
         <div className="text-center mb-8">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 bg-white border border-brand-border text-brand-teal text-xs font-semibold tracking-[0.2em] uppercase mb-3 shadow-subtle">
-            <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
-            <span>INTELLIGENT CONCIERGE</span>
+            <Scissors className="w-3.5 h-3.5 text-brand-gold" />
+            <span>STUDIO CONCIERGE</span>
           </div>
           <h1 className="font-serif text-3xl sm:text-5xl font-medium text-brand-dark tracking-tight leading-tight">
-            Your Personal Grooming Assistant
+            Your Personal Grooming Concierge
           </h1>
           <p className="mt-2 text-xs sm:text-sm text-neutral-600 font-light max-w-xl mx-auto">
             Ask about haircut styles, beard sculpting, apothecary products, or appointment availability.
@@ -124,14 +124,14 @@ export default function AIAssistantPage() {
           <div className="p-4 bg-brand-dark text-white border-b border-brand-teal/30 flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-full bg-brand-teal/20 border border-brand-teal flex items-center justify-center text-brand-gold">
-                <Sparkles className="w-4 h-4" />
+                <Scissors className="w-4 h-4" />
               </div>
               <div>
                 <h3 className="font-serif text-sm font-semibold tracking-wide text-white">
                   Atelier CutsGood Concierge
                 </h3>
-                <p className="text-[10px] text-neutral-300 font-light">
-                  Grounded in real studio knowledge & master barber rules
+                <p className="text-[11px] text-neutral-300 font-light">
+                  Services, pricing, barbers &amp; booking guidance
                 </p>
               </div>
             </div>
@@ -216,7 +216,7 @@ export default function AIAssistantPage() {
             {loading && (
               <div className="flex items-center gap-2 text-xs text-neutral-600 p-3 bg-white border border-brand-border w-max">
                 <Loader2 className="w-4 h-4 animate-spin text-brand-teal" />
-                <span>Checking salon facts...</span>
+                <span>Let me check that for you...</span>
               </div>
             )}
 
@@ -251,7 +251,7 @@ export default function AIAssistantPage() {
                   <span>Book Appointment</span>
                 </Link>
                 <Link href="/style-recommendation" className="hover:text-brand-teal font-medium flex items-center gap-1">
-                  <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
+                  <Scissors className="w-3.5 h-3.5 text-brand-gold" />
                   <span>Style Quiz</span>
                 </Link>
               </div>
@@ -263,7 +263,7 @@ export default function AIAssistantPage() {
                 className="text-[#25D366] hover:underline font-medium flex items-center gap-1"
               >
                 <MessageCircle className="w-3.5 h-3.5" />
-                <span>Human Handoff on WhatsApp</span>
+                <span>Speak with our team on WhatsApp</span>
               </a>
             </div>
           </div>

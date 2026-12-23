@@ -43,7 +43,7 @@ export function MobileBottomBar() {
         }`}
       >
         <Sparkles className="w-4 h-4 text-brand-gold" />
-        <span>AI Concierge</span>
+        <span>Concierge</span>
       </Link>
 
       <a

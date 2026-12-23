@@ -38,7 +38,7 @@ export function AboutSection() {
             </div>
 
             {/* Overlapping Floating Badge */}
-            <div className="absolute -bottom-6 -right-4 sm:-bottom-8 sm:-right-8 bg-brand-dark text-white p-6 sm:p-8 max-w-xs border-l-4 border-brand-teal shadow-2xl hidden sm:block">
+            <div className="absolute -bottom-6 -right-4 sm:-bottom-8 sm:-right-8 bg-brand-dark text-white p-6 sm:p-8 max-w-xs border border-white/15 shadow-2xl hidden sm:block">
               <span className="text-[10px] tracking-[0.25em] text-brand-gold uppercase font-semibold block mb-1">
                 OUR HERITAGE
               </span>

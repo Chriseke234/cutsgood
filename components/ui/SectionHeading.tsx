@@ -45,8 +45,8 @@ export function SectionHeading({
       </h2>
       {description && (
         <p
-          className={`mt-3.5 text-sm sm:text-base leading-relaxed font-light ${
-            isDark ? 'text-neutral-400' : 'text-neutral-600'
+          className={`mt-3.5 text-sm sm:text-base leading-relaxed font-light max-w-[65ch] ${
+            isDark ? 'text-neutral-300' : 'text-neutral-600'
           }`}
         >
           {description}

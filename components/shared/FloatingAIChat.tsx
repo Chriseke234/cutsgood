@@ -2,10 +2,11 @@
 
 import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
-import { Sparkles, X, Send, Bot, User, MessageCircle, Calendar, ArrowRight, Loader2, RefreshCw } from 'lucide-react';
+import { X, Send, MessageCircle, Calendar, Loader2, RefreshCw, Scissors } from 'lucide-react';
 import { ChatMessage } from '../../lib/types';
 import { generateSmartAssistantResponse } from '../../lib/ai/assistant';
 import { BUSINESS_INFO } from '../../lib/data';
+import { generateWhatsAppInquiryUrl } from '../../lib/whatsapp';
 
 export function FloatingAIChat() {
   const [isOpen, setIsOpen] = useState(false);
@@ -107,15 +108,12 @@ export function FloatingAIChat() {
       {!isOpen && (
         <button
           onClick={() => setIsOpen(true)}
-          aria-label="Open AI Grooming Assistant"
-          className="fixed bottom-20 sm:bottom-6 right-4 sm:right-6 z-40 group flex items-center gap-2.5 px-4 py-3 bg-brand-dark text-white rounded-full shadow-2xl border border-brand-teal/40 hover:bg-brand-teal transition-all duration-300 transform hover:scale-105"
+          aria-label="Open Studio Concierge"
+          className="fixed bottom-20 sm:bottom-6 right-4 sm:right-6 z-40 group flex items-center gap-2.5 px-4 py-3 bg-brand-dark text-white rounded-full shadow-2xl border border-brand-teal/40 hover:bg-brand-teal transition-all duration-300"
         >
-          <div className="relative">
-            <Sparkles className="w-5 h-5 text-brand-gold animate-pulse-subtle" />
-            <span className="absolute -top-1 -right-1 w-2 h-2 bg-brand-teal rounded-full animate-ping" />
-          </div>
+          <Scissors className="w-4 h-4 text-brand-gold" />
           <span className="text-xs font-semibold tracking-[0.15em] uppercase pr-1 hidden sm:inline">
-            ASK ASSISTANT
+            ASK CONCIERGE
           </span>
         </button>
       )}
@@ -125,17 +123,17 @@ export function FloatingAIChat() {
         <div
           className="fixed bottom-0 sm:bottom-6 right-0 sm:right-6 z-50 w-full sm:w-[420px] h-[92vh] sm:h-[600px] max-h-[95vh] bg-white border border-brand-border sm:rounded-lg shadow-2xl flex flex-col overflow-hidden animate-fade-in"
           role="dialog"
-          aria-label="AI Grooming Assistant Chat"
+          aria-label="Studio Concierge Chat"
         >
           {/* Header */}
           <div className="p-4 bg-brand-dark text-white border-b border-brand-teal/30 flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-full bg-brand-teal/20 border border-brand-teal flex items-center justify-center text-brand-gold">
-                <Sparkles className="w-4 h-4" />
+                <Scissors className="w-4 h-4" />
               </div>
               <div>
                 <h3 className="font-serif text-sm font-semibold tracking-wide text-white flex items-center gap-2">
-                  <span>AI Grooming Concierge</span>
+                  <span>Studio Concierge</span>
                   <span className="w-2 h-2 rounded-full bg-emerald-400" />
                 </h3>
                 <p className="text-[10px] text-neutral-300 font-light font-sans">
@@ -232,7 +230,7 @@ export function FloatingAIChat() {
             {loading && (
               <div className="flex items-center gap-2 text-xs text-neutral-600 p-2 bg-white rounded border border-brand-border w-max">
                 <Loader2 className="w-3.5 h-3.5 animate-spin text-brand-teal" />
-                <span>Consulting salon facts...</span>
+                <span>Let me check that for you...</span>
               </div>
             )}
 
@@ -241,9 +239,11 @@ export function FloatingAIChat() {
 
           {/* Quick Hand-off Strip */}
           <div className="px-4 py-2 bg-brand-bg border-t border-brand-border flex items-center justify-between text-[11px]">
-            <span className="text-neutral-600 font-light">Prefer human service?</span>
+            <span className="text-neutral-600 font-light">Speak with our front desk?</span>
             <a
-              href={`https://wa.me/${BUSINESS_INFO.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent("Hi Atelier CutsGood, I would like to speak with a human barber.")}`}
+              href={generateWhatsAppInquiryUrl({
+                customMessage: "I would like to speak with a barber at the studio.",
+              })}
               target="_blank"
               rel="noopener noreferrer"
               className="text-brand-teal hover:underline font-medium flex items-center gap-1"

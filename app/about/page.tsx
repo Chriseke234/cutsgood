@@ -62,7 +62,7 @@ export default function AboutPage() {
               </p>
 
               <p className="mt-4 text-sm sm:text-base text-neutral-600 font-light leading-relaxed">
-                Our craftsmen are master barbers with decades of combined international discipline. From our complimentary single-malt bar to our bespoke AI style recommendations, every detail is engineered to make you look and feel exceptionally confident.
+                Our craftsmen are master barbers with decades of combined international discipline. From our complimentary single-malt bar to our bespoke style consultations, every detail is crafted to make you look and feel exceptionally confident.
               </p>
 
               {/* 4 Core Pillars */}
@@ -142,7 +142,7 @@ export default function AboutPage() {
       </section>
 
       {/* 3. Hospital-Grade Hygiene & Sterilization Protocol */}
-      <section className="py-20 lg:py-28 max-w-container mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="hygiene" className="scroll-mt-24 py-20 lg:py-28 max-w-container mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="UNCOMPROMISING STANDARDS"
           title="THE ATELIER HYGIENE PROTOCOL"
@@ -232,7 +232,7 @@ export default function AboutPage() {
                   {barber.specialty}
                 </p>
                 <div className="mt-4 pt-3 border-t border-brand-border/60 flex items-center justify-between">
-                  <span className="text-[10px] font-mono text-neutral-400">
+                  <span className="text-[11px] font-mono text-neutral-600">
                     {barber.experienceYears} Years Exp
                   </span>
                   <Link

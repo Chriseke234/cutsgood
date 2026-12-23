@@ -128,30 +128,35 @@ export function Header() {
             {/* Right Nav & Action Cluster */}
             <div className="flex items-center justify-end space-x-7 xl:space-x-9">
               <nav className="flex items-center space-x-7 xl:space-x-8" aria-label="Main Right Navigation">
-                {/* AI Concierge Streamlined Dropdown */}
+                {/* Concierge Streamlined Dropdown */}
                 <div
                   className="relative"
                   onMouseEnter={handleAiMouseEnter}
                   onMouseLeave={handleAiMouseLeave}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Escape') setIsAiDropdownOpen(false);
+                  }}
                 >
                   <button
+                    type="button"
+                    onClick={() => setIsAiDropdownOpen((prev) => !prev)}
                     aria-expanded={isAiDropdownOpen}
+                    aria-haspopup="true"
                     className={`text-[12px] font-medium tracking-[0.22em] uppercase transition-colors flex items-center gap-1.5 py-1.5 ${
                       isAiActive
                         ? 'text-brand-teal font-semibold'
                         : 'text-brand-dark hover:text-brand-teal'
                     }`}
                   >
-                    <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
-                    <span>AI Concierge</span>
+                    <span>Concierge</span>
                     <ChevronDown
-                      className={`w-3.5 h-3.5 text-neutral-400 transition-transform duration-200 ${
+                      className={`w-3.5 h-3.5 text-neutral-500 transition-transform duration-200 ${
                         isAiDropdownOpen ? 'rotate-180 text-brand-teal' : ''
                       }`}
                     />
                   </button>
 
-                  {/* AI Dropdown Menu */}
+                  {/* Concierge Dropdown Menu */}
                   {isAiDropdownOpen && (
                     <div className="absolute top-full right-0 mt-2 w-72 bg-white border border-brand-border shadow-dropdown p-3 space-y-1 animate-fade-in">
                       <Link
@@ -160,14 +165,14 @@ export function Header() {
                         className="p-3 rounded hover:bg-brand-bg flex items-start gap-3 group transition-colors"
                       >
                         <div className="w-8 h-8 rounded bg-brand-teal/10 flex items-center justify-center text-brand-teal group-hover:bg-brand-teal group-hover:text-white shrink-0 transition-colors">
-                          <Sparkles className="w-4 h-4" />
+                          <MessageCircle className="w-4 h-4" />
                         </div>
                         <div>
                           <h4 className="text-xs font-semibold text-brand-dark group-hover:text-brand-teal transition-colors">
-                            AI Grooming Assistant
+                            Studio Concierge
                           </h4>
-                          <p className="text-[11px] text-neutral-500 font-light leading-snug mt-0.5">
-                            24/7 conversational studio concierge
+                          <p className="text-[11px] text-neutral-600 font-light leading-snug mt-0.5">
+                            24/7 personal grooming guidance
                           </p>
                         </div>
                       </Link>
@@ -182,10 +187,10 @@ export function Header() {
                         </div>
                         <div>
                           <h4 className="text-xs font-semibold text-brand-dark group-hover:text-brand-teal transition-colors">
-                            AI Style Consultation
+                            Style Consultation
                           </h4>
-                          <p className="text-[11px] text-neutral-500 font-light leading-snug mt-0.5">
-                            Tailored haircut & barber quiz
+                          <p className="text-[11px] text-neutral-600 font-light leading-snug mt-0.5">
+                            Tailored haircut &amp; barber quiz
                           </p>
                         </div>
                       </Link>
@@ -198,9 +203,15 @@ export function Header() {
                   className="relative"
                   onMouseEnter={handleMoreMouseEnter}
                   onMouseLeave={handleMoreMouseLeave}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Escape') setIsMoreDropdownOpen(false);
+                  }}
                 >
                   <button
+                    type="button"
+                    onClick={() => setIsMoreDropdownOpen((prev) => !prev)}
                     aria-expanded={isMoreDropdownOpen}
+                    aria-haspopup="true"
                     className={`text-[12px] font-medium tracking-[0.22em] uppercase transition-colors flex items-center gap-1.5 py-1.5 ${
                       isMoreActive
                         ? 'text-brand-teal font-semibold'
@@ -209,7 +220,7 @@ export function Header() {
                   >
                     <span>Explore</span>
                     <ChevronDown
-                      className={`w-3.5 h-3.5 text-neutral-400 transition-transform duration-200 ${
+                      className={`w-3.5 h-3.5 text-neutral-500 transition-transform duration-200 ${
                         isMoreDropdownOpen ? 'rotate-180 text-brand-teal' : ''
                       }`}
                     />

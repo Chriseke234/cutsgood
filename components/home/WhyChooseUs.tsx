@@ -24,8 +24,8 @@ export function WhyChooseUs() {
     },
     {
       title: "CONVENIENCE",
-      subtitle: "Seamless Connectivity",
-      desc: "Book online in 30 seconds, consult our 24/7 AI grooming assistant, or connect directly with our concierge team via WhatsApp.",
+      subtitle: "Effortless Booking",
+      desc: "Book online in moments, message our 24/7 studio concierge, or connect directly with our front desk via WhatsApp.",
       icon: Smartphone,
     },
   ];
@@ -36,7 +36,7 @@ export function WhyChooseUs() {
         <SectionHeading
           eyebrow="THE ATELIER STANDARD"
           title="WHY CHOOSE US"
-          description="We uphold traditional barbering values while integrating modern precision and seamless digital convenience."
+          description="We uphold traditional barbering values while delivering modern precision and unhurried hospitality."
           align="center"
         />
 

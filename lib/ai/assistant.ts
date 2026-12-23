@@ -1,5 +1,6 @@
-import { BUSINESS_INFO, SERVICES, BARBERS, PRODUCTS, FAQS } from '../data';
-import { ChatMessage, StyleQuizAnswers, StyleRecommendation } from '../types';
+import { BUSINESS_INFO, SERVICES, BARBERS } from '../data';
+import { ChatMessage } from '../types';
+import { generateWhatsAppInquiryUrl } from '../whatsapp';
 
 export const SYSTEM_PROMPT = `
 You are the personal grooming concierge for ${BUSINESS_INFO.name}.
@@ -25,7 +26,7 @@ ${BARBERS.map(b => `  * ${b.name} (${b.title}): ${b.specialty}`).join('\n')}
 `;
 
 /**
- * Smart Local AI Engine: Natural conversational intelligence grounded in real business data.
+ * Local Studio Concierge Responder: Natural conversational guidance grounded in real business data.
  */
 export function generateSmartAssistantResponse(userInput: string, history: ChatMessage[] = []): ChatMessage {
   const query = userInput.toLowerCase().trim();
@@ -151,7 +152,9 @@ export function generateSmartAssistantResponse(userInput: string, history: ChatM
       text: `Absolutely. I'd be happy to connect you directly with our barbershop concierge on WhatsApp for personal assistance.`,
       suggestions: ['Open WhatsApp Chat', 'Call Us: +1 (555) 019-2834', 'Back to Menu'],
       actionText: 'Chat on WhatsApp',
-      actionLink: `https://wa.me/${BUSINESS_INFO.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent("Hi Atelier CutsGood, I'd like to speak with a concierge team member.")}`,
+      actionLink: generateWhatsAppInquiryUrl({
+        customMessage: "I'd like to speak with a concierge team member.",
+      }),
       actionType: 'whatsapp',
     };
   }
